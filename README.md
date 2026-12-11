@@ -3,7 +3,24 @@
 
 Desarrollador Full Stack con más de **5 años de experiencia**, especializado en el ecosistema **Java, Spring Boot y Angular**. Trayectoria en el diseño y desarrollo de servicios backend en los sectores **Fintech** (cheques electrónicos para entidades bancarias) y **Salud**, integrando comunicación segura con **mTLS**, mensajería con **RabbitMQ**, automatización de tareas con **Quartz Scheduler**, ingesta y procesamiento masivo de datos con **Apache POI**, reportes y credenciales digitales en **PDF (JasperReports y PDFBox)** y resolución de incidencias en producción (**Grafana y logs en Linux**). Desarrollo de **microservicios y APIs REST**, implementación del patrón **BFF (Backend for Frontend)**, seguridad con **Keycloak (OAuth2 / JWT)**, despliegues en entornos contenerizados (**OpenShift, Docker, Kubernetes**) y servicios Cloud (**AWS S3**), complementada con la aplicación de **Clean Code, SOLID, Patrones de Diseño** y la implementación de **Arquitectura Hexagonal (Ports & Adapters)** en proyectos de código abierto.
 
+En mis proyectos personales combino **Harness Engineering** con rigor proporcional: **ODD** (*Outcome-Driven Development*) para cambios acotados y **SDD** (*Spec-Driven Development*) para funcionalidades o cambios arquitectónicos, con especificaciones, guardrails y verificación automatizada.
+
 🌐 **[Portfolio Web](https://vargasjuanj.github.io)** &bull; 💼 **[LinkedIn](https://www.linkedin.com/in/juan-vargas-dev/)** &bull; 🎨 **[Behance](https://www.behance.net/juanvargas54)**
+
+---
+
+### 🧪 Proyecto destacado: QueryLand.IA
+
+[![Plan EXPLAIN y B+Tree físico de QueryLand.IA](https://raw.githubusercontent.com/vargasjuanj/QueryLandIA/main/docs/screenshots/07-explain-tree-btree-highlighted.png)](https://vargasjuanj.github.io/QueryLandIA/)
+
+Laboratorio visual para analizar y optimizar consultas SQL en **PostgreSQL 17**, con inspección física B+Tree y un coach conectable a Ollama local.
+
+- **Ingeniería:** Arquitectura Hexagonal, flujo **SDD/ODD** y Harness Engineering versionado con constitución, `AGENTS.md`, skills, comandos, especificaciones y gates de verificación.
+- **Evidencia:** en una ejecución validada, las lecturas bajaron de **100 a 4 bloques (-96%)**; inspección B+Tree mediante `pageinspect`, con degradación explícita cuando no está disponible.
+- **Tres modos:** demo **PGlite/WebAssembly**, monolito **Java 21/Spring Boot + Angular 21** y perfil local **Cloud-Sim** con gateway, microservicios y telemetría SQS.
+- **Calidad:** `./scripts/verify.sh`, Spotless, ArchUnit, JUnit/Testcontainers y Vitest; la suite de integración PostgreSQL con Testcontainers también pasó.
+
+**Enlaces:** [Demo WebAssembly](https://vargasjuanj.github.io/QueryLandIA/) · [Repositorio](https://github.com/vargasjuanj/QueryLandIA) · [GIF recorrido completo](https://github.com/vargasjuanj/QueryLandIA/blob/main/docs/demos/querylandia-demo.gif) · [GIF B+Tree](https://github.com/vargasjuanj/QueryLandIA/blob/main/docs/demos/querylandia-btree.gif)
 
 ---
 
@@ -12,9 +29,9 @@ Desarrollador Full Stack con más de **5 años de experiencia**, especializado e
 - **Backend & Mensajería:** `Java (8/11/17/21)` • `Spring Boot` • `Spring Security (OAuth2 / JWT)` • `Spring Cloud (Feign)` • `RabbitMQ` • `REST APIs` • `JBoss / WildFly`
 - **Seguridad, Tareas & Archivos:** `mTLS (Certificados X.509)` • `Keycloak` • `Quartz Scheduler` • `Apache POI` • `JasperReports` • `Apache PDFBox`
 - **Frontend:** `Angular` • `TypeScript` • `RxJS` • `Angular Material` • `Jest` • `HTML5 / CSS3`
-- **Bases de Datos:** `IBM DB2` • `Microsoft SQL Server` • `MySQL` • `MongoDB`
+- **Bases de Datos:** `PostgreSQL 17` • `IBM DB2` • `Microsoft SQL Server` • `MySQL` • `MongoDB`
 - **Cloud, DevOps & Monitoreo:** `OpenShift (ConfigMaps, Secrets)` • `Docker` • `Kubernetes` • `AWS (S3 / Certified Cloud Practitioner)` • `Linux (SSH)` • `Grafana` • `CI/CD (Jenkins)` • `Git`
-- **Arquitectura:** `Clean Code & SOLID` • `Patrones de Diseño` • `Arquitectura Hexagonal (Ports & Adapters)` • `Domain-Driven Design (DDD)` • `BFF`
+- **Arquitectura & Engineering:** `Clean Code & SOLID` • `Arquitectura Hexagonal` • `SDD` • `ODD` • `Harness Engineering` • `DDD` • `BFF`
 
 ---
 

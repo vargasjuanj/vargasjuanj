@@ -11,16 +11,16 @@ En mis proyectos personales combino **Harness Engineering** con rigor proporcion
 
 ### 🧪 Proyecto destacado: QueryLand.IA
 
-[![Plan EXPLAIN y B+Tree físico de QueryLand.IA](https://raw.githubusercontent.com/vargasjuanj/QueryLandIA/main/docs/screenshots/07-explain-tree-btree-highlighted.png)](https://vargasjuanj.github.io/QueryLandIA/)
+[![Plan EXPLAIN y B+Tree físico de QueryLand.IA](https://raw.githubusercontent.com/vargasjuanj/QueryLandIA/main/docs/screenshots/01-postgresql-local-pageinspect.png)](https://vargasjuanj.github.io/QueryLandIA/)
 
-Laboratorio visual para analizar y optimizar consultas SQL en **PostgreSQL 17**, con inspección física B+Tree y un coach conectable a Ollama local.
+Laboratorio visual para analizar y optimizar consultas SQL reales en **PostgreSQL 17**, con inspección física B+Tree, conector externo Solo Lectura y asistente de tuning con IA opcional.
 
-- **Ingeniería:** Arquitectura Hexagonal, flujo **SDD/ODD** y Harness Engineering versionado con constitución, `AGENTS.md`, skills, comandos, especificaciones y gates de verificación.
-- **Evidencia:** en una ejecución validada, las lecturas bajaron de **100 a 4 bloques (-96%)**; inspección B+Tree mediante `pageinspect`, con degradación explícita cuando no está disponible.
-- **Tres modos:** demo **PGlite/WebAssembly**, monolito **Java 21/Spring Boot + Angular 21** y perfil local **Cloud-Sim** con gateway, microservicios y telemetría SQS.
-- **Calidad:** `./scripts/verify.sh`, Spotless, ArchUnit, JUnit/Testcontainers y Vitest; la suite de integración PostgreSQL con Testcontainers también pasó.
+- **Arquitectura Hexagonal (Ports & Adapters):** núcleo Java 21 puro aislado de Spring, JDBC y Jackson, validado en cada build con **ArchUnit**; todos los proveedores externos viven detrás de puertos para **cambiar de proveedor de IA** (`LlmClientPort`, hoy Ollama local `qwen2.5-coder:3b`) o **intercambiar motores/runtimes SQL** (`DatabaseExplainPort`, `QueryEnginePort`) sin tocar la lógica de dominio.
+- **Harness Engineering + SDD/ODD:** constitución técnica (`docs/constitution.md`), `AGENTS.md`, skills, comandos, especificaciones archivadas en `sdd/archive/` y gates automáticos (`verify.ps1` / `verify.sh`, Spotless, JUnit + Testcontainers, Vitest).
+- **Evidencia real:** comparador empírico *Antes vs. Después* sobre PostgreSQL 17 (**`100 → 29 bloques`**, `-71% I/O` y hasta **`31 → 3 bloques`**, `-90,3% I/O` con `Index Only Scan` y `0 Heap Fetches`); inspección B+Tree vía `pageinspect` con degradación transparente a `pg_stats`.
+- **Tres modos y seguridad:** demo **PGlite/WebAssembly** en navegador (sin IA ni servidor), monolito **Java 21 / Spring Boot 4 + Angular 21 (Material 3)** con conector externo **Solo Lectura + SSL** (`BEGIN READ ONLY` + `ROLLBACK` + AST), y perfil **Cloud-Sim** con microservicios, Resilience4j, SQS Emulator y Jaeger.
 
-**Enlaces:** [Demo WebAssembly](https://vargasjuanj.github.io/QueryLandIA/) · [Repositorio](https://github.com/vargasjuanj/QueryLandIA) · [GIF recorrido completo](https://github.com/vargasjuanj/QueryLandIA/blob/main/docs/demos/querylandia-demo.gif) · [GIF B+Tree](https://github.com/vargasjuanj/QueryLandIA/blob/main/docs/demos/querylandia-btree.gif)
+**Enlaces:** [Demo WebAssembly](https://vargasjuanj.github.io/QueryLandIA/) · [Repositorio](https://github.com/vargasjuanj/QueryLandIA) · [GIF recorrido completo](https://github.com/vargasjuanj/QueryLandIA/blob/main/docs/demos/querylandia-demo.gif) · [GIF WASM y BD externa](https://github.com/vargasjuanj/QueryLandIA/blob/main/docs/demos/querylandia-modos-wasm-externa.gif) · [GIF B+Tree](https://github.com/vargasjuanj/QueryLandIA/blob/main/docs/demos/querylandia-btree.gif)
 
 ---
 

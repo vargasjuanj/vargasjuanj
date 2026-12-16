@@ -57,15 +57,10 @@ Laboratorio visual para analizar y optimizar consultas SQL reales en **PostgreSQ
 
 ---
 
-### 🔐 Seguridad, DevOps & Creación de Contenido
+### 🔐 Seguridad, Producto & Otros Proyectos
 
 - 🛡️ [**Keycloak Full Stack Security**](https://github.com/vargasjuanj/KeyCloak-Angular-Spring)  
-  Implementación integral de autenticación y autorización corporativa conectando **Spring Boot** (Resource Server OAuth2/JWT) y **Angular** (Guards e Interceptores HTTP).  
-  - 📺 [Ver serie práctica en YouTube (14 videos paso a paso)](https://www.youtube.com/playlist?list=PLxD7UVJ_L1lSoBUlvVzxP3wqGvuFS5S23)
-
-- ⚙️ **Automatización & CI/CD:**  
-  Configuración y demostración de pipelines automatizados de construcción y pruebas continuas.  
-  - 📺 [Ver video demostrativo de CI/CD con Jenkins en YouTube](https://www.youtube.com/watch?v=vq5E6P1CLQ4)
+  Implementación integral de autenticación y autorización corporativa conectando **Spring Boot** (Resource Server OAuth2/JWT) y **Angular** (Guards e Interceptores HTTP).
 
 - 🚀 **Mi Primer Cumple (Plataforma Full Stack):**  
   Desarrollo End-to-End con **Spring Boot**, persistencia híbrida (**MySQL** y **MongoDB Atlas**) y frontend reactivo en **Angular**, articulado con un diseño de producto centrado en el usuario.  
